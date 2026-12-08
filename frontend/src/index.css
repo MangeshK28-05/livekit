@@ -1,0 +1,45 @@
+:root {
+  --bg-primary: #000000;
+  --bg-surface: #0a0a0c;
+  --bg-elevated: #121216;
+  --border-subtle: #1f1f24;
+  --border-focus: #10b981;
+  --text-primary: #fafafa;
+  --text-muted: #8a8a93;
+  --accent: #10b981;
+  --accent-hover: #059669;
+  --accent-glow: rgba(16, 185, 129, 0.15);
+  --danger: #ef4444;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Override LiveKit default theme to match minimal black + emerald */
+[data-lk-theme='default'] {
+  --lk-bg: #000000;
+  --lk-bg2: #0a0a0c;
+  --lk-bg3: #121216;
+  --lk-bg4: #1a1a20;
+  --lk-border-color: #1f1f24;
+  --lk-accent-bg: #10b981;
+  --lk-accent-fg: #000000;
+  --lk-fg: #fafafa;
+  --lk-fg2: #a1a1aa;
+}
+
